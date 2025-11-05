@@ -1,2 +1,6 @@
 Line from main branch
+<<<<<<< HEAD
 Different change from main branch
+=======
+Change from branch1
+>>>>>>> branch1
